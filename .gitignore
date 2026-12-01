@@ -1,0 +1,16 @@
+# Logs y metadatos de Spark/Derby
+*.log
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Checkpoints locales (Structured Streaming)
+checkpoint*/
+checkpoints/
+
+# Caché y entornos Python/SO
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
