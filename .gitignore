@@ -1,16 +1,23 @@
-# Logs y metadatos de Spark/Derby
-*.log
-derby.log
+# Metadatos y almacén local de Spark / Hive
 metastore_db/
 spark-warehouse/
+derby.log
 
-# Checkpoints locales (Structured Streaming)
-checkpoint*/
+# Checkpoints, logs y caché local
 checkpoints/
-
-# Caché y entornos Python/SO
+logs/
+*.log
+.ivy2/
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
+
+# Carpeta de intercambio y datos del clúster local
+lab-data/
+*.csv
+*.parquet
+
+# Sistema operativo y editores
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
