@@ -47,7 +47,7 @@ Para dotar de contexto histórico a las alertas térmicas sin desplazar lógica 
 
 ### Evidencias E2
 
-![alt text](/evidencias/image-3.png)
+![alt text](/evidencias/image3.png)
 
 ![alt text](/evidencias/image-4.png)
 
