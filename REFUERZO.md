@@ -11,6 +11,7 @@ El trabajo se organiza en la rama `refuerzo-spark-sql` (o subcarpeta `refuerzo/`
 
 ```text
 ├── docs
+├── evidencias
 ├── sql/
 │   └── auditoria_calidad.sql
 ├── src/
@@ -29,11 +30,11 @@ Para evitar el descarte silencioso de telemetría anómala y habilitar la audito
 
 ### Evidencias E1
 
-![alt text](image.png)
+![alt text](/evidencias/image.png)
 
-![alt text](image-1.png)
+![alt text](/evidencias/image-1.png)
 
-![alt text](image-2.png)
+![alt text](/evidencias/image-2.png)
 
 ---
 
@@ -47,11 +48,11 @@ Para dotar de contexto histórico a las alertas térmicas sin desplazar lógica 
 
 ### Evidencias E2
 
-![alt text](image-3.png)
+![alt text](/evidencias/image-3.png)
 
-![alt text](image-4.png)
+![alt text](/evidencias/image-4.png)
 
-![alt text](image-5.png)
+![alt text](/evidencias/image-5.png)
 
 ---
 
@@ -145,13 +146,13 @@ La inspección de la Spark Web UI [2] permite contrastar el comportamiento de es
 
 ### Evidencias E3
 
-![alt text](image-6.png)
+![alt text](/evidencias/image-6.png)
 
-![alt text](image-7.png)
+![alt text](/evidencias/image-7.png)
 
-![alt text](image-8.png)
+![alt text](/evidencias/image-8.png)
 
-![alt text](image-9.png)
+![alt text](/evidencias/image-9.png)
 
 ---
 
