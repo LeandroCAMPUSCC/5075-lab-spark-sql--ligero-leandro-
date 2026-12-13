@@ -69,6 +69,7 @@ df_alertas_enriquecidas = spark.sql("""
 """)
 
 
+
 # 5. Bloque 3 (Auditoría Catalyst): mostrar plan lógico y físico (EXPLAIN EXTENDED)
 print("\n" + "=" * 80)
 print("EXPLAIN EXTENDED - PLAN DE EJECUCION STREAM-STATIC JOIN")
