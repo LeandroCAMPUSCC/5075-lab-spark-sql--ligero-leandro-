@@ -10,7 +10,6 @@
 El trabajo se organiza en la rama `refuerzo-spark-sql` (o subcarpeta `refuerzo/`), manteniendo íntegro el fichero `.gitignore` y excluyendo directorios temporales de ejecución (`metastore_db/`, `spark-warehouse/`):
 
 ```text
-├── docs
 ├── evidencias
 ├── sql/
 │   └── auditoria_calidad.sql
