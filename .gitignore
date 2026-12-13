@@ -15,6 +15,7 @@ __pycache__/
 lab-data/
 *.csv
 *.parquet
+dwh/
 
 # Sistema operativo y editores
 .DS_Store
